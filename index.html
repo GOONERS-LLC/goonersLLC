@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GOONERS LLC</title>
-  <meta name="description" content="GOONERS LLC — a two-person software development studio." />
+  <title>GOONERS LLC — Accessible Software Studio</title>
+  <meta name="description" content="GOONERS LLC — an independent software studio building accessible, fast apps for Windows, iPhone and iPad." />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⌘</text></svg>" />
 </head>
@@ -14,158 +14,174 @@
 
   <header class="header">
     <div class="wrap header-inner">
-      <a href="./" class="logo" aria-label="GOONERS LLC home">GOONERS</a>
+      <a href="./" class="logo" aria-label="GOONERS LLC home">
+        <span class="logo-mark" aria-hidden="true">G</span>
+        <span>GOONERS LLC</span>
+      </a>
       <nav aria-label="Primary">
-        <a href="#openframe">Openframe</a>
-        <a href="#lighthouse">Lighthouse</a>
+        <a href="#apps">Apps</a>
         <a href="#touchline">Touchline</a>
-        <a href="#homeboard">Homeboard</a>
         <a href="#about">About</a>
         <a href="services.html">Services</a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
 
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <p class="tag">Independent software studio</p>
-        <h1>Built with care.<br />Made to <em>last.</em></h1>
-        <p class="sub">Thoughtful websites, useful tools, and clean code — made by people who care about the details.</p>
-        <a href="services.html" class="btn">See our services →</a>
+        <h1 id="hero-title">Built with care.<br />Made for <span class="hero-accent">everyone.</span></h1>
+        <p class="sub">
+          Offline-first apps and developer tools engineered from day one for screen readers,
+          keyboard navigation, and clean performance.
+        </p>
+        <div class="hero-actions">
+          <a href="#apps" class="btn btn-primary">Browse our apps</a>
+          <a href="services.html" class="btn">See our services</a>
+        </div>
       </div>
     </section>
 
-    <section id="openframe" class="section" aria-labelledby="openframe-title">
-      <div class="wrap narrow">
-        <h2 id="openframe-title">Our App</h2>
-        <details class="app-card">
-          <summary>
-            <strong>Openframe</strong>
-            <span>A video editor, photo editor and file converter built for screen reader users.</span>
-          </summary>
-          <div class="app-details">
-            <p>
-              Openframe can be used entirely from the keyboard and works with screen readers such as NVDA.
-              Edit video on a timeline, retouch photos, and convert files, all with spoken feedback for every action.
+    <section id="apps" class="section" aria-labelledby="apps-heading">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="apps-heading">Our Apps</h2>
+          <p class="section-lead">Every app below is free of adverts and accounts, with full screen-reader and keyboard support.</p>
+        </div>
+
+        <div class="apps-grid">
+
+          <article id="touchline" class="app-card" aria-labelledby="touchline-title">
+            <div class="app-head">
+              <h3 id="touchline-title">Touchline</h3>
+              <span class="app-badge">iPhone &amp; iPad</span>
+            </div>
+            <p class="app-tagline">An offline football management game, fully playable with VoiceOver.</p>
+            <p class="app-desc">
+              Run a club as chairman, manage from the dugout, lead a national team, or play through a full player career.
+              Every screen works with VoiceOver, and full club names are always read aloud instead of abbreviations.
             </p>
-            <ul>
-              <li>Timeline video editing with filters, transitions, text and captions</li>
-              <li>Photo editing with crop, resize, filters and spoken photo descriptions</li>
-              <li>Conversion between video, audio, image and document formats</li>
-              <li>A built-in assistant that takes plain-English commands</li>
-              <li>Every keyboard shortcut can be changed</li>
+            <ul class="app-features">
+              <li>Owner, manager, international, and player career modes with board meetings and tactics</li>
+              <li>Minute-by-minute match engine with detailed spoken commentary, crowd audio, and haptics</li>
+              <li>Full football pyramid with promotion, relegation, cups, qualifiers, and world tournaments</li>
+              <li>Real 2026-27 squads across 34 leagues, completely offline with no accounts or adverts</li>
             </ul>
-            <p class="app-meta">Version 3.6.0 &middot; Windows 10 or 11, 64-bit &middot; 96 MB. Video and audio features need FFmpeg.</p>
-            <a href="downloads/openframe/Openframe-Setup-3.6.0.exe" class="btn btn-primary" download>Download Installer</a>
-          </div>
-        </details>
-      </div>
-    </section>
+            <div class="app-footer">
+              <p class="app-meta">Version 3.6.0 &middot; iOS and iPadOS 17 or newer &middot; 8 MB &middot; Unsigned IPA, install it with a sideloading tool such as Feather.</p>
+              <div class="app-actions">
+                <a href="downloads/touchline/Touchline-3.6.0.ipa" class="btn btn-primary" download aria-label="Download Touchline IPA for iOS and iPadOS">Download Touchline IPA</a>
+              </div>
+            </div>
+          </article>
 
-    <section id="lighthouse" class="section" aria-labelledby="lighthouse-title">
-      <div class="wrap narrow">
-        <h2 id="lighthouse-title">Lighthouse for OBS Studio</h2>
-        <details class="app-card">
-          <summary>
-            <strong>Lighthouse</strong>
-            <span>A plugin that makes OBS Studio usable and fun with the NVDA screen reader.</span>
-          </summary>
-          <div class="app-details">
-            <p>
+          <article id="openframe" class="app-card" aria-labelledby="openframe-title">
+            <div class="app-head">
+              <h3 id="openframe-title">Openframe</h3>
+              <span class="app-badge">Windows</span>
+            </div>
+            <p class="app-tagline">A video editor, photo editor and file converter built for screen reader users.</p>
+            <p class="app-desc">
+              Openframe can be used entirely from the keyboard and works with screen readers such as NVDA.
+              Edit video on a timeline, retouch photos, and convert files with spoken feedback for every action.
+            </p>
+            <ul class="app-features">
+              <li>Timeline video editing with filters, transitions, text, and captions</li>
+              <li>Photo editing with crop, resize, filters, and spoken photo descriptions</li>
+              <li>Conversion between video, audio, image, and document formats</li>
+              <li>Built-in plain-English command assistant and fully customizable shortcuts</li>
+            </ul>
+            <div class="app-footer">
+              <p class="app-meta">Version 3.6.0 &middot; Windows 10 or 11, 64-bit &middot; 96 MB. Video and audio features need FFmpeg.</p>
+              <div class="app-actions">
+                <a href="downloads/openframe/Openframe-Setup-3.6.0.exe" class="btn btn-primary" download aria-label="Download Openframe Windows installer">Download Installer</a>
+              </div>
+            </div>
+          </article>
+
+          <article id="lighthouse" class="app-card" aria-labelledby="lighthouse-title">
+            <div class="app-head">
+              <h3 id="lighthouse-title">Lighthouse</h3>
+              <span class="app-badge">Windows &middot; OBS Studio</span>
+            </div>
+            <p class="app-tagline">A plugin that makes OBS Studio usable and fun with the NVDA screen reader.</p>
+            <p class="app-desc">
               Lighthouse gives OBS a voice. It labels OBS's own windows for NVDA and adds an all-in-one Command Center
               built for the keyboard, so you can stream and record without needing to see the screen.
             </p>
-            <ul>
-              <li>Global keys that control OBS from anywhere, even inside a game</li>
-              <li>Add, arrange and adjust scenes, sources and audio using plain words</li>
-              <li>Spoken warnings if you talk while muted, your mic clips, or your picture goes black</li>
-              <li>Hear what your stream looks like, and have text on the output read aloud</li>
-              <li>Pre-flight and mic checks, original sound cues, and updates that always ask first</li>
+            <ul class="app-features">
+              <li>Global hotkeys that control OBS from anywhere, even inside a game</li>
+              <li>Add, arrange, and adjust scenes, sources, and audio using plain words</li>
+              <li>Spoken warnings if you talk while muted, clip your mic, or lose video</li>
+              <li>Hear what your stream looks like and have on-screen text read aloud</li>
             </ul>
-            <p class="app-meta">Version 1.3.1 &middot; Windows 10 or 11, 64-bit &middot; OBS Studio 32 or newer &middot; 3 MB. Windows SmartScreen may show a warning because the installer isn't code-signed.</p>
-            <a href="downloads/lighthouse/Lighthouse-Setup-1.3.1.exe" class="btn btn-primary" download>Download Installer</a>
-          </div>
-        </details>
-      </div>
-    </section>
+            <div class="app-footer">
+              <p class="app-meta">Version 1.3.1 &middot; Windows 10 or 11, 64-bit &middot; OBS Studio 32 or newer &middot; 3 MB. Windows SmartScreen may show a warning because the installer isn't code-signed.</p>
+              <div class="app-actions">
+                <a href="downloads/lighthouse/Lighthouse-Setup-1.3.1.exe" class="btn btn-primary" download aria-label="Download Lighthouse Windows installer">Download Installer</a>
+              </div>
+            </div>
+          </article>
 
-    <section id="touchline" class="section" aria-labelledby="touchline-title">
-      <div class="wrap narrow">
-        <h2 id="touchline-title">Touchline for iPhone and iPad</h2>
-        <details class="app-card">
-          <summary>
-            <strong>Touchline</strong>
-            <span>An offline football management game, fully playable with VoiceOver.</span>
-          </summary>
-          <div class="app-details">
-            <p>
-              Found a club and run it from the boardroom, or take a manager's job and win matches from the dugout.
-              Every screen works with VoiceOver, and full club names are always read aloud instead of abbreviations.
+          <article id="homeboard" class="app-card" aria-labelledby="homeboard-title">
+            <div class="app-head">
+              <h3 id="homeboard-title">Homeboard</h3>
+              <span class="app-badge">Windows &amp; iOS</span>
+            </div>
+            <p class="app-tagline">One accessible app for your whole smart home, instead of a different app for every brand.</p>
+            <p class="app-desc">
+              Control lights, plugs, blinds, locks, thermostats, and speakers from every brand in one place.
+              Every control has a spoken label, working with VoiceOver on iPhone and NVDA, JAWS, or Narrator on Windows.
             </p>
-            <ul>
-              <li>Owner and manager careers with staff, facilities, sponsors, tactics, training and a kit designer</li>
-              <li>A minute-by-minute match engine with detailed spoken commentary, a reactive crowd and haptics</li>
-              <li>A full football pyramid with promotion, relegation, cups and international tournaments</li>
-              <li>Real 2026-27 squads across 34 leagues, with transfers, renewals, a youth academy and AI clubs</li>
-              <li>Works completely offline, with no accounts and no adverts</li>
+            <ul class="app-features">
+              <li>Sign in with Amazon for Alexa devices, Echo speakers, and routines</li>
+              <li>Apple Home on iPhone plus direct control of Govee, Hue, SwitchBot, Kasa, LIFX, WiZ, Sonos, and SmartThings</li>
+              <li>Custom scenes, room controls, and sunrise/sunset schedules</li>
+              <li>Works locally on Wi-Fi wherever possible, with no Homeboard account or adverts</li>
             </ul>
-            <p class="app-meta">Version 3.6.0 &middot; iOS and iPadOS 17 or newer &middot; 8 MB &middot; Unsigned IPA, install it with a sideloading tool such as Feather.</p>
-            <a href="downloads/touchline/Touchline-3.6.0.ipa" class="btn btn-primary" download>Download IPA</a>
-          </div>
-        </details>
+            <div class="app-footer">
+              <p class="app-meta">Version 0.1.13 &middot; Windows 10/11 (3 MB) &middot; iOS/iPadOS 15+ (4 MB, unsigned IPA; Apple Home requires HomeKit entitlement).</p>
+              <div class="app-actions">
+                <a href="downloads/homeboard/Homeboard_0.1.13_x64-setup.exe" class="btn btn-primary" download aria-label="Download Homeboard for Windows">Download for Windows</a>
+                <a href="downloads/homeboard/Homeboard-0.1.13-unsigned.ipa" class="btn" download aria-label="Download Homeboard IPA for iOS">Download IPA</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
       </div>
     </section>
 
-    <section id="homeboard" class="section" aria-labelledby="homeboard-title">
+    <section id="about" class="section section-alt" aria-labelledby="about-heading">
       <div class="wrap narrow">
-        <h2 id="homeboard-title">Homeboard for Windows, iPhone and iPad</h2>
-        <details class="app-card">
-          <summary>
-            <strong>Homeboard</strong>
-            <span>One accessible app for your whole smart home, instead of a different app for every brand.</span>
-          </summary>
-          <div class="app-details">
-            <p>
-              Control lights, plugs, blinds, locks, thermostats and speakers from every brand in one place.
-              Every control has a spoken label, so it works with VoiceOver on iPhone and NVDA, JAWS or Narrator on Windows.
-            </p>
-            <ul>
-              <li>Sign in with Amazon to bring in everything linked to Alexa, plus your Echo speakers and Alexa routines</li>
-              <li>Apple Home on iPhone, and direct control of Govee, Philips Hue, SwitchBot, TP-Link Kasa, LIFX, WiZ, Sonos, Samsung SmartThings and more</li>
-              <li>Your own scenes, room controls, and schedules at set times or around sunrise and sunset</li>
-              <li>The same device from two brands' apps shows up once, using the fastest connection</li>
-              <li>Works locally on your Wi-Fi wherever it can, with no Homeboard account and no adverts</li>
-            </ul>
-            <p class="app-meta">Version 0.1.13 &middot; Windows 10 or 11, 64-bit &middot; 3 MB. Windows SmartScreen may show a warning because the installer isn't code-signed.</p>
-            <a href="downloads/homeboard/Homeboard_0.1.13_x64-setup.exe" class="btn btn-primary" download>Download for Windows</a>
-            <p class="app-meta">Version 0.1.13 &middot; iOS and iPadOS 15 or newer &middot; 4 MB &middot; Unsigned IPA, install it with a sideloading tool such as Feather. Apple Home needs a signing certificate with the HomeKit capability.</p>
-            <a href="downloads/homeboard/Homeboard-0.1.13-unsigned.ipa" class="btn btn-primary" download>Download IPA</a>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <section id="about" class="section">
-      <div class="wrap narrow">
-        <h2>About</h2>
-        <p>
-          GOONERS is a small, hands-on software studio. We bring curiosity,
-          high standards, and a practical eye to every project — from the first idea to the final polish.
-        </p>
-        <p>
-          Accessibility and performance are not add-ons here. They are part of the craft,
-          so the things we make feel good to use and stand up over time.
-        </p>
+        <div class="section-header">
+          <h2 id="about-heading">About GOONERS LLC</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            GOONERS LLC is a small, hands-on software studio. We bring curiosity,
+            high standards, and a practical eye to every project — from the first idea to the final polish.
+          </p>
+          <p>
+            Accessibility and performance are not add-ons here. They are part of the craft,
+            so the things we make feel good to use and stand up over time.
+          </p>
+        </div>
       </div>
     </section>
 
   </main>
 
   <footer class="footer">
-    <div class="wrap">
+    <div class="wrap footer-inner">
       <p>&copy; 2026 GOONERS LLC</p>
+      <nav aria-label="Footer">
+        <a href="#apps">Apps</a>
+        <a href="services.html">Services</a>
+        <a href="#main">Back to top</a>
+      </nav>
     </div>
   </footer>
 

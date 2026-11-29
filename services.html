@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Services — GOONERS LLC</title>
-  <meta name="description" content="What GOONERS LLC builds — web development, custom software, accessibility, and apps." />
+  <meta name="description" content="What GOONERS LLC builds — web development, custom software, accessibility audits, and cross-platform apps." />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⌘</text></svg>" />
 </head>
@@ -14,41 +14,45 @@
 
   <header class="header">
     <div class="wrap header-inner">
-      <a href="./" class="logo" aria-label="GOONERS LLC home">GOONERS</a>
+      <a href="./" class="logo" aria-label="GOONERS LLC home">
+        <span class="logo-mark" aria-hidden="true">G</span>
+        <span>GOONERS LLC</span>
+      </a>
       <nav aria-label="Primary">
         <a href="./">Home</a>
-        <a href="services.html" class="active">Services</a>
+        <a href="services.html" aria-current="page">Services</a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
 
-    <section class="page-hero">
+    <section class="page-hero" aria-labelledby="services-title">
       <div class="wrap narrow">
         <p class="tag">What we do</p>
-        <h1>Services</h1>
+        <h1 id="services-title">Services</h1>
+        <p class="section-lead">Practical engineering with accessibility built into every layer.</p>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" aria-label="Service offerings">
       <div class="wrap narrow">
         <ul class="services">
           <li>
-            <strong>Web Development</strong>
-            <span>Fast, responsive sites and web apps built with modern tools and best practices.</span>
+            <h2>Web Development</h2>
+            <p>Fast, responsive websites and web apps built with clean semantic markup and modern standards.</p>
           </li>
           <li>
-            <strong>Custom Software</strong>
-            <span>APIs, automation tools, and platforms — engineered to solve real problems.</span>
+            <h2>Custom Software</h2>
+            <p>APIs, automation tools, and desktop utilities — engineered to solve real problems cleanly.</p>
           </li>
           <li>
-            <strong>Accessibility</strong>
-            <span>Audits and fixes to make your existing products usable by everyone.</span>
+            <h2>Accessibility</h2>
+            <p>Screen-reader audits, keyboard navigation, and WCAG fixes to make existing products usable by everyone.</p>
           </li>
           <li>
-            <strong>App Development</strong>
-            <span>Cross-platform mobile and desktop apps with clean architecture.</span>
+            <h2>App Development</h2>
+            <p>iOS, iPadOS, and Windows apps with thoughtful architecture and reliable offline behaviour.</p>
           </li>
         </ul>
       </div>
@@ -57,8 +61,12 @@
   </main>
 
   <footer class="footer">
-    <div class="wrap">
+    <div class="wrap footer-inner">
       <p>&copy; 2026 GOONERS LLC</p>
+      <nav aria-label="Footer">
+        <a href="./">Home</a>
+        <a href="services.html" aria-current="page">Services</a>
+      </nav>
     </div>
   </footer>
 

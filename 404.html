@@ -11,18 +11,28 @@
   <a href="#main" class="skip-link">Skip to main content</a>
   <header class="header">
     <div class="wrap header-inner">
-      <a href="./" class="logo" aria-label="GOONERS LLC home">GOONERS</a>
-      <nav aria-label="Primary"><a href="./">Home</a><a href="services.html">Services</a></nav>
+      <a href="./" class="logo" aria-label="GOONERS LLC home">
+        <span class="logo-mark" aria-hidden="true">G</span>
+        <span>GOONERS LLC</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="./">Home</a>
+        <a href="services.html">Services</a>
+      </nav>
     </div>
   </header>
-  <main id="main" class="not-found">
-    <section class="wrap narrow">
+  <main id="main" class="not-found" tabindex="-1">
+    <section class="wrap narrow" aria-labelledby="not-found-title">
       <p class="tag">404</p>
-      <h1>This page took a wrong turn.</h1>
+      <h1 id="not-found-title">This page took a wrong turn.</h1>
       <p>Let’s get you back to something we made on purpose.</p>
-      <a class="btn" href="./">Back home</a>
+      <a class="btn btn-primary" href="./">Back home</a>
     </section>
   </main>
-  <footer class="footer"><div class="wrap"><p>&copy; 2026 GOONERS LLC</p></div></footer>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 GOONERS LLC</p>
+    </div>
+  </footer>
 </body>
 </html>
