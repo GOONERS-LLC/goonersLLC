@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.1",
-    "file":  "Lighthouse-Setup-1.3.1.exe",
-    "sha256":  "fef274dbc89b9deefb7c4b6fc0b57ad2d1062ec6148453f10f6039162a4d3d6a",
-    "notes":  "More reliable update downloads."
+    "version":  "1.3.2",
+    "file":  "Lighthouse-Setup-1.3.2.exe",
+    "sha256":  "153d310af38ded40976b4ded692b45be369d8c4a5bc12303b8977b1e1dbde559",
+    "notes":  "OBS now comes to the front with keyboard focus on the Scenes list when it starts, so you never need a mouse. The Command Center key also brings it to the front from any app."
 }
